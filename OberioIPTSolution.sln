@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OberioDomain", "OberioDomain\OberioDomain.csproj", "{024BB20D-4152-43FD-9184-F8795D34F37A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OberioFramework", "OberioFramework\OberioFramework.csproj", "{28DE54E3-0793-4784-970D-360BC617AF42}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OberioYouTubeViewer", "OberioYouTubeViewer\OberioYouTubeViewer.csproj", "{7473240A-1A10-445E-864C-D9F369AB2686}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "SubjectsDatabase", "SubjectsDatabase\SubjectsDatabase.sqlproj", "{856C8202-3C52-4BB9-8FBC-81AE0545BF74}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentIDRegistration", "StudentIDRegistration\StudentIDRegistration.csproj", "{47961CF7-8B40-4F78-A4DA-DE1543D2C0E3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Oberio_Domain", "Oberio_Domain\Oberio_Domain.csproj", "{8B18321D-E21F-4DEB-A545-520B113BDC17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Oberio_Framework", "Oberio_Framework\Oberio_Framework.csproj", "{2591D0CF-75DC-4FB0-86E1-78FDFB84A25E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{024BB20D-4152-43FD-9184-F8795D34F37A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{024BB20D-4152-43FD-9184-F8795D34F37A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{024BB20D-4152-43FD-9184-F8795D34F37A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{024BB20D-4152-43FD-9184-F8795D34F37A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28DE54E3-0793-4784-970D-360BC617AF42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28DE54E3-0793-4784-970D-360BC617AF42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28DE54E3-0793-4784-970D-360BC617AF42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28DE54E3-0793-4784-970D-360BC617AF42}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7473240A-1A10-445E-864C-D9F369AB2686}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7473240A-1A10-445E-864C-D9F369AB2686}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7473240A-1A10-445E-864C-D9F369AB2686}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7473240A-1A10-445E-864C-D9F369AB2686}.Release|Any CPU.Build.0 = Release|Any CPU
+		{856C8202-3C52-4BB9-8FBC-81AE0545BF74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{856C8202-3C52-4BB9-8FBC-81AE0545BF74}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{856C8202-3C52-4BB9-8FBC-81AE0545BF74}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{856C8202-3C52-4BB9-8FBC-81AE0545BF74}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{856C8202-3C52-4BB9-8FBC-81AE0545BF74}.Release|Any CPU.Build.0 = Release|Any CPU
+		{856C8202-3C52-4BB9-8FBC-81AE0545BF74}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{47961CF7-8B40-4F78-A4DA-DE1543D2C0E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47961CF7-8B40-4F78-A4DA-DE1543D2C0E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47961CF7-8B40-4F78-A4DA-DE1543D2C0E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47961CF7-8B40-4F78-A4DA-DE1543D2C0E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B18321D-E21F-4DEB-A545-520B113BDC17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B18321D-E21F-4DEB-A545-520B113BDC17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B18321D-E21F-4DEB-A545-520B113BDC17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B18321D-E21F-4DEB-A545-520B113BDC17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2591D0CF-75DC-4FB0-86E1-78FDFB84A25E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2591D0CF-75DC-4FB0-86E1-78FDFB84A25E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2591D0CF-75DC-4FB0-86E1-78FDFB84A25E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2591D0CF-75DC-4FB0-86E1-78FDFB84A25E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9941A1FF-36B3-4003-B051-FF472449504E}
+	EndGlobalSection
+EndGlobal
